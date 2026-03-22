@@ -1,0 +1,24 @@
+# Local state files
+port.json
+*.log
+__pycache__/
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Large model files (joblib/h5) - usually pushed separately or via LFS
+# But here we assume models/ are small or intended to be pushed
+# models/*.joblib
+# models/*.h5
+
+# Python environment
+venv/
+env/
+.env
+
+# Data files
+data/*.csv
+data/*.json
+!data/.gitkeep
